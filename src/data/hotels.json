@@ -1,0 +1,80 @@
+[
+  {
+    "id": "hotel-1",
+    "name": "The Palais Royale",
+    "location": "Beverly Hills, CA",
+    "price": 560,
+    "rating": 4.9,
+    "type": "Boutique",
+    "rooms": 120,
+    "shortDescription": "A glamorous urban retreat with concierge service and rooftop dining.",
+    "description": "The Palais Royale is a premier luxury hotel offering bespoke service, elegant suites, and stunning city views. Enjoy rooftop dining, private spa treatments, and curated experiences tailored to your stay.",
+    "amenities": ["Rooftop lounge", "Spa & wellness", "Private chef", "Valet parking", "Infinity pool"],
+    "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "hotel-2",
+    "name": "Aureate Coast Resort",
+    "location": "Malibu, CA",
+    "price": 720,
+    "rating": 4.8,
+    "type": "Resort",
+    "rooms": 86,
+    "shortDescription": "Oceanfront luxury with private cabanas and sunset terraces.",
+    "description": "Aureate Coast Resort blends coastal serenity with five-star amenities. Guests enjoy ocean-view suites, curated surfing lessons, private beach access, and award-winning cuisine.",
+    "amenities": ["Private beach", "Infinity pool", "Fine dining", "Yoga studio", "Water sports"],
+    "image": "https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "hotel-3",
+    "name": "Opulence Tower",
+    "location": "New York, NY",
+    "price": 630,
+    "rating": 4.7,
+    "type": "Skyline Hotel",
+    "rooms": 192,
+    "shortDescription": "Sky-high luxury in the heart of the city with panoramic skyline views.",
+    "description": "Opulence Tower offers sophisticated rooms, Michelin-grade dining, and a private club lounge. Enjoy an elevated stay above Manhattan with personalized service around the clock.",
+    "amenities": ["Rooftop bar", "Club lounge", "City tours", "24/7 concierge", "Spa treatment rooms"],
+    "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "hotel-4",
+    "name": "Velvet Suites",
+    "location": "Paris, France",
+    "price": 480,
+    "rating": 4.6,
+    "type": "Boutique",
+    "rooms": 78,
+    "shortDescription": "Romantic Parisian hideaway with artful decor and intimate dining.",
+    "description": "Velvet Suites delivers a refined Paris escape with stylish rooms, curated art installations, and gourmet dining experiences. Perfect for couples seeking a memorable luxury stay.",
+    "amenities": ["Gourmet breakfast", "Wine cellar", "Art concierge", "Chauffeur service", "Rooftop terrace"],
+    "image": "https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "hotel-5",
+    "name": "Azure Highlands Lodge",
+    "location": "Aspen, CO",
+    "price": 520,
+    "rating": 4.9,
+    "type": "Lodge",
+    "rooms": 64,
+    "shortDescription": "Mountain sophistication with ski concierge and firelit lounges.",
+    "description": "Azure Highlands Lodge is your alpine sanctuary offering warm interiors, private ski guides, and luxury fireplaces. Ideal for wellness-focused escapes in snowy peaks.",
+    "amenities": ["Ski concierge", "Fireplace lounge", "Hot tubs", "Wellness spa", "Private cabins"],
+    "image": "https://images.unsplash.com/photo-1519821172141-b0d7be6a4f8c?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "hotel-6",
+    "name": "Celestial Bay Retreat",
+    "location": "Dubai, UAE",
+    "price": 810,
+    "rating": 5.0,
+    "type": "Resort",
+    "rooms": 210,
+    "shortDescription": "Ultra-luxury resort with private yachts and desert excursions.",
+    "description": "Celestial Bay Retreat blends exotic opulence with modern design. Enjoy private yacht trips, desert safaris, and tailored spa rituals in an elevated resort experience.",
+    "amenities": ["Private yacht", "Desert safari", "Spa rituals", "Fine dining", "Butler service"],
+    "image": "https://images.unsplash.com/photo-1483721310020-03333e577078?auto=format&fit=crop&w=1200&q=80"
+  }
+]

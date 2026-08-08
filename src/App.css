@@ -1,0 +1,92 @@
+:root {
+  --gold: #d4af37;
+  --dark-bg: #080b13;
+  --panel-bg: rgba(20, 23, 36, 0.95);
+}
+
+body {
+  background: radial-gradient(circle at top, rgba(212, 175, 55, 0.12), transparent 30%),
+    linear-gradient(180deg, #090c15 0%, #0c1220 100%);
+  color: #f8f9fa;
+}
+
+.bg-dark-custom {
+  background: #090c15 !important;
+}
+
+.text-gold {
+  color: var(--gold) !important;
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  border-color: rgba(212, 175, 55, 0.9);
+  color: #111;
+}
+
+.btn-outline-gold {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.btn-outline-gold:hover,
+.btn-outline-gold:focus {
+  background-color: rgba(212, 175, 55, 0.12);
+  color: #fff;
+  border-color: var(--gold);
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  background-color: #c89f2c;
+  color: #111;
+}
+
+.card-glass {
+  background: rgba(10, 14, 27, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+}
+
+.hero-hero {
+  background-image: url('https://images.unsplash.com/photo-1501117716987-c8e192f2f54e?auto=format&fit=crop&w=1800&q=75');
+  background-position: center;
+  background-size: cover;
+  min-height: 520px;
+}
+
+.hero-overlay {
+  background: rgba(9, 12, 21, 0.75);
+}
+
+.form-control-dark,
+.form-select-dark {
+  background-color: #111827;
+  border-color: rgba(212, 175, 55, 0.2);
+  color: #f8f9fa;
+}
+
+.form-control-dark:focus,
+.form-select-dark:focus {
+  background-color: #111827;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+  color: #f8f9fa;
+}
+
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--gold);
+}
+
+.footer-links a {
+  color: rgba(248, 249, 250, 0.72);
+}
+
+.footer-links a:hover {
+  color: var(--gold);
+}
+
+.card-title small {
+  color: rgba(248, 249, 250, 0.7);
+}
